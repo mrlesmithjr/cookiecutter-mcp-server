@@ -1,0 +1,10 @@
+{
+  "project_name": "my-mcp-server",
+  "package_name": "{{ cookiecutter.project_name.lower().replace('-', '_').replace(' ', '_') }}",
+  "description": "An MCP server built with FastMCP",
+  "version": "0.1.0",
+  "github_username": "mrlesmithjr",
+  "mcp_server_instructions": "Use these tools to...",
+  "has_cli": ["yes", "no"],
+  "has_config": ["yes", "no"]
+}

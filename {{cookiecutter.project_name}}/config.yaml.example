@@ -1,0 +1,4 @@
+# {{cookiecutter.project_name}} configuration
+# Copy to config.yaml and fill in your values.
+
+# example_setting: value
