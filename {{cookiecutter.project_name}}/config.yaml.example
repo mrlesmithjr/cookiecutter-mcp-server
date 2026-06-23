@@ -1,4 +1,7 @@
 # {{cookiecutter.project_name}} configuration
-# Copy to config.yaml and fill in your values.
+# Copy to ~/.config/{{cookiecutter.package_name}}/config.yaml and fill in your values.
 
 # example_setting: value
+{% if cookiecutter.has_database == "yes" %}
+# db_path: ~/.local/share/{{cookiecutter.package_name}}/{{cookiecutter.package_name}}.db  # optional override
+{% endif %}
