@@ -6,5 +6,6 @@
   "github_username": "mrlesmithjr",
   "mcp_server_instructions": "Use these tools to...",
   "has_cli": ["yes", "no"],
-  "has_config": ["yes", "no"]
+  "has_config": ["yes", "no"],
+  "has_database": ["yes", "no"]
 }

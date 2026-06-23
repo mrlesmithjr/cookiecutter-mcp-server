@@ -2,8 +2,6 @@
 
 import json
 
-import pytest
-
 from {{cookiecutter.package_name}}.mcp_server import example_tool
 
 
